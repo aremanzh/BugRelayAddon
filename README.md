@@ -56,3 +56,9 @@ All policy flags default to `OFF` so existing MantisBT Core thresholds and proje
 | `POST` | `/api/rest/plugins/BugRelayAddon/notifications/{id}/read` | Mark a single notification as read |
 | `POST` | `/api/rest/plugins/BugRelayAddon/notifications/read-all` | Mark all notifications as read |
 | `POST` | `/api/rest/plugins/BugRelayAddon/notifications/test` | Create a test notification for the signed-in user |
+
+## License
+
+Copyright (C) 2026 BugRelay
+
+BugRelayAddon is free software, licensed under the [GNU General Public License v2.0](LICENSE), the same license family as MantisBT itself. You may redistribute and modify it under the terms of that license. It comes with no warranty.
